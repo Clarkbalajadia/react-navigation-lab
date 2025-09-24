@@ -13,9 +13,20 @@ function Home() {
   return (
     <div>
       <h2>Welcome to the Home Page</h2>
-      <p><a href="https://react.dev" target="_blank" rel="noreferrer">Go to React Docs</a></p>
-      <p><a href="/files/guide.pdf" target="_blank">Download Guide (PDF)</a></p>
-      <p><a href="#section1">Jump to Section 1</a></p>
+      <p>
+        <a href="https://react.dev" target="_blank" rel="noreferrer">
+          Go to React Docs
+        </a>
+      </p>
+      <p>
+        <a href="/files/guide.pdf" target="_blank">Download Guide (PDF)</a>
+      </p>
+      {/* Anchor link */}
+      <p>
+        <a href="#section1">Jump to Section 1</a>
+      </p>
+
+      {/* Target Section */}
       <div style={{ marginTop: "200px" }} id="section1">
         <h3>Section 1</h3>
         <p>This is a specific point in the page.</p>
